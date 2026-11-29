@@ -21,7 +21,7 @@ Desenvolvedor focado no ecossistema **Python**, com experiência prática no des
 ---
 
 ### 📌 Projetos em Destaque
-
+- ⚙️ .[**ReativaZap**](https://github.com/Edmundocabocolino/reativazap) — Sistema SaaS de automação de lembretes e pós-venda via WhatsApp para pequenos negócios, com Node.js, Express, PostgreSQL e Prisma.
 - 🛒 [**Ateliê da Cris**](https://github.com/Edmundocabocolino/projeto-site-atelie-da-cris) — Aplicação web desenvolvida em Django com templates dinâmicos e persistência em banco de dados SQLite.
 - 🧮 [**Calculadora PyQt5**](https://github.com/Edmundocabocolino/calculadora) — Calculadora desktop modular com interface gráfica construída utilizando Python e a biblioteca PyQt5.
 - ⚙️ [**Automação & Coleta de Dados**](https://github.com/Edmundocabocolino/coleta-de-dados-do-jogo-double-da-blazer) — Scripts para extração, tratamento e análise estatística de resultados.
